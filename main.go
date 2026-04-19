@@ -31,5 +31,17 @@ func main() {
 	}
 
 	fmt.Println("back into a Go datastructure", xp2)
+
+	http.HandleFunc("/encode", foo)
+	http.HandleFunc("/decode", foo)
+	http.ListenAndServe(":8080", nil)
 	
+}
+
+func foo(w http.ResponseWriter, r *http.Request) {
+
+}
+
+func bar(w http.ResponseWritter, r *http.Request) {
+
 }
